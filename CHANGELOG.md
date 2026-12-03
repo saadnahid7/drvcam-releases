@@ -12,6 +12,30 @@ update older builds to the latest.
 > Earlier 0.9.4–0.9.7 alpha builds were published during early testing and are kept as
 > drafts for their download history; they are superseded by the releases below.
 
+## 1.0.9 (versionCode 93)
+
+Stable release over 1.0.8.
+
+### New
+- Stock-camera guard — the target picker recognises your device's built-in (OEM)
+  camera app, whose camera path DRVCAM can't drive, and blocks selecting it with a
+  note pointing to Open Camera or another camera app from the Play Store. Camera
+  apps you install yourself stay selectable.
+
+### Fixed
+- Camera feed in Chrome — on some devices the injected camera didn't reach Chrome
+  while other apps were fine. A per-boot authorization mismatch inside Chrome's
+  sandbox is corrected, so the feed comes through.
+
+## 1.0.8 (versionCode 92)
+
+Stable release over 1.0.7.
+
+### New
+- Native Camera Injection — an optional setting (off by default) that keeps the
+  camera's reported focus, exposure and ISO state consistent with the image you
+  inject, so apps that read that state before capturing see a steady, ready camera.
+
 ## 1.0.7 (versionCode 91)
 
 Stable release over 1.0.6.1.
