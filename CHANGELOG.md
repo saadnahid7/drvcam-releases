@@ -12,6 +12,17 @@ update older builds to the latest.
 > Earlier 0.9.4–0.9.7 alpha builds were published during early testing and are kept as
 > drafts for their download history; they are superseded by the releases below.
 
+## 1.0.10 (versionCode 94)
+
+Stable release over 1.0.9.
+
+### New
+- Broader framework support — DRVCAM now runs on libxposed API 101 frameworks
+  (previously 102+), so it works with more LSPosed / Vector builds.
+
+### Changed
+- Tidier Native Camera Injection description in Settings.
+
 ## 1.0.9 (versionCode 93)
 
 Stable release over 1.0.8.
