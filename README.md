@@ -72,6 +72,8 @@
 
 Grab the build that matches your device from the **[latest release](https://github.com/saadnahid7/drvcam-releases/releases/latest)**. Each release includes a `SHA256SUMS.txt` — verify your download before installing. The same builds and an interactive picker are also on the [product page](https://www.droidrooter.com/drvcam/).
 
+**Obtainium:** [add DRVCAM to Obtainium](obtainium://app/%7B%22id%22%3A%22com.droidrooter.virtualcamera%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fsaadnahid7%2Fdrvcam-releases%22%2C%22author%22%3A%22saadnahid7%22%2C%22name%22%3A%22DRVCAM%22%2C%22preferredApkIndex%22%3A0%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%20%5C%22phone%5C%22%7D%22%7D) to get update notifications for the phone build (arm64). Or add `https://github.com/saadnahid7/drvcam-releases` manually and set the APK filter to `phone`.
+
 ## Install
 
 1. Download and install the APK that matches your Android version and device type (above).
