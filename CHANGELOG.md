@@ -12,6 +12,26 @@ update older builds to the latest.
 > Earlier 0.9.4–0.9.7 alpha builds were published during early testing and are kept as
 > drafts for their download history; they are superseded by the releases below.
 
+## 1.1.0 (versionCode 95)
+
+Stable release over 1.0.10.
+
+### New
+- No LSPosed required — a new Zygisk-only mode. Install the DRVCAM Zygisk module from
+  inside the app and inject without LSPosed/Vector; pick your framework (LSPosed or
+  Zygisk) at sign-in. Works across Android 9–17.
+- Live Motion — image sources drift subtly so a still reads as live video instead of a
+  frozen frame. On by default; toggle in Settings.
+
+### Changed & fixed
+- Improved compatibility with Chrome and other WebRTC-based apps.
+- Snapchat camera now works on more Samsung devices (high-resolution capture).
+- Open Camera preview orientation corrected on the Camera2 path.
+- More reliable network-stream (RTSP) playback and first-frame handling.
+- More reliable injection after the app or a target app updates.
+- Hook stability on Android 15, 16 and 17.
+- Clearer sign-in message when the device clock is wrong.
+
 ## 1.0.10 (versionCode 94)
 
 Stable release over 1.0.9.
